@@ -18,6 +18,7 @@ MONGO_URI=mongodb://127.0.0.1:27017/taskdb
 JWT_SECRET=task_manager_secret_key
 
 5️⃣ Run the Server
+
 npm run dev
 
 ✅ Successful Server Output
